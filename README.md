@@ -56,9 +56,7 @@ heart-disease-neural-networks-pytorch/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://git clone https://github.com
-cd heart-disease-neural-networks-pytorch
-
+   git clone https://github.com/chimchng/heart-disease-neural-networks-pytorch.git
    cd heart-disease-neural-networks-pytorch
    ```
 
@@ -67,17 +65,14 @@ cd heart-disease-neural-networks-pytorch
    pip install -r requirements.txt
    ```
 
-3. **Run in Google Colab:**
-   Click the **Open in Colab** badge at the top of this page to execute the notebook interactively in the cloud.
+3. **Run in Google Colab:** Click the **Open in Colab** badge at the top of this page to execute the notebook interactively in the cloud.
 
-   ---
+---
 
 ## Academic Context & Acknowledgments
 
 This project was adapted from an academic coursework assignment on Neural Network fundamentals. To ensure full reproducibility and comply with data-sharing guidelines, the original local dataset was replaced with the public **UCI Heart Disease dataset (ID = 45)** via `ucimlrepo`.
 
-
-   
 
 
 
