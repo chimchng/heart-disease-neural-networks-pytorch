@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/NumPy-1.24%2B-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Status-Completed-2EA44F?style=for-the-badge" alt="Status" />
-  <a href="[https](https://)://https://colab.research.google.com/drive/1hy0tNu_5oBbT9oP6ECvnlzehym9avJp9" target="_blank">
+  <a href="https://colab.research.google.com/drive/1hy0tNu_5oBbT9oP6ECvnlzehym9avJp9" target="_blank">
     <img src="https://img.shields.io/badge/Open_in_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Open in Colab" />
   </a>
 
