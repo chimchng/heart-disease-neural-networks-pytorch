@@ -32,7 +32,7 @@ An end-to-end exploration of neural network fundamentals applied to binary class
 
 ## Dataset & Automated Fetching
 
-To ensure full reproducibility without relying on local CSV files, the notebook fetches the public **Heart Disease dataset** directly from the [UCI Machine Learning Repository](archive.ics.uci.edu/dataset/45/heart+disease) via `ucimlrepo` (`id=45`):
+To ensure full reproducibility without relying on local CSV files, the notebook fetches the public **Heart Disease dataset** directly from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/45/heart+disease) via `ucimlrepo` (`id=45`):
 
 * **Samples:** 303 patient records (297 after removing rows with missing values).
 * **Target Transformation:** Converted from multi-class (`0–4`) to binary classification (`0` = No heart disease, `1` = Presence of heart disease).
