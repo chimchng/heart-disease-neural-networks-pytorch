@@ -56,7 +56,9 @@ heart-disease-neural-networks-pytorch/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://git clone https://github.com
+cd heart-disease-neural-networks-pytorch
+
    cd heart-disease-neural-networks-pytorch
    ```
 
