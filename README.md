@@ -21,10 +21,10 @@ An end-to-end exploration of neural network fundamentals applied to binary class
   * Custom NumPy implementation of the classic Perceptron learning rule.
   * Validation on linearly separable 2D synthetic data.
   * Empirical demonstration of linear decision boundary limitations on real-world clinical features (`thalach` vs. `oldpeak`).
-* **Part 2: Manual Forward & Backward Pass **
+* Part 2: Manual Forward & Backward Pass **
   * Implementing multi-layer perceptrons (MLPs) and non-linear activation functions from scratch.
   * Computing exact gradients manually via the chain rule and applying weight updates without autograd.
-* **Part 3: Deep Learning with PyTorch **
+* Part 3: Deep Learning with PyTorch **
   * Training and evaluating neural networks using `torch.nn`, `BCEWithLogitsLoss`, and optimizers (`SGD`, `Adam`).
   * Analyzing model complexity, generalization, and overfitting on the full 13-feature clinical dataset.
 
